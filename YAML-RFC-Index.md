@@ -28,6 +28,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-024]] | Explicit external variables
 | [[RFC-025]] | Fix Regexp for Floats in JSON Schema
 | [[RFC-026]] | Allow "double quoted" Block Scalar
+| [[RFC-027]] | Remove multiline flow scalars in blocks
 
 # New RFC Ideas
 

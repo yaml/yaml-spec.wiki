@@ -29,6 +29,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-025]] | Fix Regexp for Floats in JSON Schema
 | [[RFC-026]] | Allow "double quoted" Block Scalar
 | [[RFC-027]] | Remove multiline flow scalars in blocks
+| [[RFC-028]] | Forbid bare documents (except the first)
 
 # New RFC Ideas
 

@@ -30,6 +30,7 @@ YAML language changes will be written up as RFCs.
 | [[RFC-026]] | Allow "double quoted" Block Scalar
 | [[RFC-027]] | Remove multiline flow scalars in blocks
 | [[RFC-028]] | Forbid bare documents (except the first)
+| [[RFC-029]] | Require space after alias as mapping key
 
 # New RFC Ideas
 

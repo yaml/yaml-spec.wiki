@@ -1,0 +1,7 @@
+<details>
+<summary>RFC-[% rfc %]</summary>
+<blockquote>
+[% SET template = "RFC-${rfc}.md";
+   INCLUDE "$template" %]
+</blockquote>
+</details>

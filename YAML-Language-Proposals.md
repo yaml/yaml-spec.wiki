@@ -1,3 +1,9 @@
+# DEPRECATED
+
+This wiki page has been deprecated.
+
+See new the new [YAML 1.3 Specification Proposal](../blob/spec-1.3/YAML-1-3-Spec-Proposal.md).
+
 # Overview
 
 This document is a list of proposed changes for YAML 1.3 and YAML 2.0. Both

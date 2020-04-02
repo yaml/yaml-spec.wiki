@@ -1,7 +1,5 @@
-Welcome to the yaml-spec wiki.
+This wiki has been DEPRECATED.
 
-This wiki is currently being used to discuss future development of the YAML
-data language.
+It is was formerly being used to discuss future development of the YAML data language.
 
-* [[YAML Language Proposals]]
-* [[YAML RFC Index]]
+It's content has been moved into files of the yaml-spec repository itself.
